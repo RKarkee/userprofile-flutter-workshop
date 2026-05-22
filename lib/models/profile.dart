@@ -5,6 +5,7 @@ class Profile {
   final String email;
   final String phone;
   final String address;
+  final String gender;
 
   Profile({
     required this.name,
@@ -13,6 +14,7 @@ class Profile {
     required this.email,
     required this.phone,
     required this.address,
+    required this.gender,
   });
   factory Profile.fromJson(Map<String, dynamic> json) {
     return Profile(
@@ -22,6 +24,7 @@ class Profile {
       email: json['email'] ?? '',
       phone: json['phone'] ?? '',
       address: json['address'] ?? ' ',
+      gender: json['gender'] ?? 'Others'
     );
   }
 }

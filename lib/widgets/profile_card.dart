@@ -102,9 +102,11 @@ class ProfileCard extends StatelessWidget {
                   child: Column(
                     children: [
                        // Info Rows
+                      ProfileItem(icon: Icons.person, title: 'Gender', value: profile.gender),
                       ProfileItem(icon: Icons.phone, title: 'Phone', value: profile.phone),
                       ProfileItem(icon: Icons.location_on, title: 'Address', value: profile.address),
                       ProfileItem(icon: Icons.email, title: 'Email', value: profile.email),
+
                       const SizedBox(height: 30),
                     ],
                   ),
